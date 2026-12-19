@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.out
+*.obj
+/build/
+.vscode/
+/students.csv
+/professors.csv
+/lessons.csv
+/student_lessons.csv
+/professor_lessons.csv
